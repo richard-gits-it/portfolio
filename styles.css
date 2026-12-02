@@ -207,6 +207,17 @@ section { margin-bottom: 56px; }
 
 .card-meta { font-size: 14px; color: var(--muted); margin: -2px 0 10px; }
 .card-desc { font-size: 15px; line-height: 1.55; }
+.card-status {
+  align-self: flex-start;
+  margin-bottom: 8px;
+  padding: 1px 8px;
+  font-size: 12px;
+  font-weight: 500;
+  color: #7a5b00;
+  background: #fbf3db;
+  border-radius: 4px;
+}
+.panel-intro { font-size: 15px; color: var(--muted); max-width: 640px; margin-bottom: 16px; }
 .card-more { margin-top: 10px; font-size: 14px; color: var(--muted); }
 @media (hover: hover) { .card.clickable:hover .card-more { color: var(--accent); } }
 

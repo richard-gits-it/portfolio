@@ -155,6 +155,7 @@
       <div class="tab-list" role="tablist">
         <button class="tab active" role="tab" data-tab="pc-certs"><span class="ico">✔</span>Certifications</button>
         <button class="tab" role="tab" data-tab="pc-projects"><span class="ico">≣</span>Projects</button>
+        <button class="tab" role="tab" data-tab="pc-learning"><span class="ico">✎</span>Learning Path</button>
       </div>
 
       <div class="tab-panel active" id="pc-certs">
@@ -190,6 +191,42 @@
           <button class="card clickable" onclick="openArticle('honeypot')">
             <div class="card-title">Cloud Honeypot Monitoring Lab (OCI)</div>
             <p class="card-desc">Deployed a Linux honeypot on Oracle Cloud Infrastructure to observe unauthorized access attempts, monitoring SSH auth activity and network traffic for brute-force and reconnaissance behavior.</p>
+            <div class="card-more">Read more</div>
+          </button>
+        </div>
+      </div>
+
+      <div class="tab-panel" id="pc-learning">
+        <p class="panel-intro">A self-paced path through identity, MFA and VPNs. Each project is a hands-on lab paired with current reading, and each page fills in with real results as I finish it.</p>
+        <div class="card-grid">
+          <button class="card clickable" onclick="openArticle('lp-identity')">
+            <span class="card-status">Up next</span>
+            <div class="card-title">Project 1: Identity Foundations</div>
+            <p class="card-desc">A clean Entra ID tenant, role-based access, and hybrid sync with a Windows Server lab.</p>
+            <div class="card-more">Read more</div>
+          </button>
+          <button class="card clickable" onclick="openArticle('lp-mfa')">
+            <span class="card-status">Planned</span>
+            <div class="card-title">Project 2: MFA &amp; Conditional Access</div>
+            <p class="card-desc">From basic MFA to phishing-resistant sign-in for admins, using report-only policies, passkeys and sign-in log queries.</p>
+            <div class="card-more">Read more</div>
+          </button>
+          <button class="card clickable" onclick="openArticle('lp-privileged')">
+            <span class="card-status">Planned</span>
+            <div class="card-title">Project 3: Privileged Access &amp; Help Desk Hardening</div>
+            <p class="card-desc">Just-in-time admin roles, access reviews, and a reset-verification runbook for the help desk.</p>
+            <div class="card-more">Read more</div>
+          </button>
+          <button class="card clickable" onclick="openArticle('lp-vpn')">
+            <span class="card-status">Planned</span>
+            <div class="card-title">Project 4: VPNs, from WireGuard to Azure</div>
+            <p class="card-desc">WireGuard and IPsec on Proxmox, Azure VPN Gateway, and a balanced look at VPN versus zero-trust access.</p>
+            <div class="card-more">Read more</div>
+          </button>
+          <button class="card clickable" onclick="openArticle('lp-capstone')">
+            <span class="card-status">Planned</span>
+            <div class="card-title">Capstone: Secure Remote Access, End to End</div>
+            <p class="card-desc">One scenario that ties identity, MFA, VPN and logging together, proven with a written test report.</p>
             <div class="card-more">Read more</div>
           </button>
         </div>
